@@ -8,11 +8,11 @@ OpenPGP ID: `f3139fd696cdd23e`
 ![Substrant Inbox](https://github.com/reversed-coffee/reversed-coffee/raw/refs/heads/main/inbox-llc.svg)
 
 
-IT systems/infrastructure engineer. I develop unique solutions, write low-level code for fun, love cybersecurity, and run a homelab complex enough to require an automation matrix. Yes, it's an obsession.
+IT systems/infrastructure engineer. I develop unique solutions, write low-level code for fun, love cybersecurity, and run a miniature datacenter.
 
 - 🧑‍💻 Actively developing several technologies [@substrant](https://github.com/substrant/)
-- 💻 Working with IT networks and systems
-- 🎓 Actively attending college for CS
+- 💻 Working with IT/OT infrastructure day-to-day
+- 🔒 Interested in security research, reverse engineering, and low level software
 
 #### Specializations
 
